@@ -1,7 +1,7 @@
 # Product Backlog
+[Link al Product Backlog / Github Project](https://github.com/users/santiagoalarc/projects/2/views/1)
 
 ## Planeación Inicial Para Inception
-[Link al Product Backlog / Project](https://github.com/users/santiagoalarc/projects/2/views/1)
 
 |  ID  | Puntos de Historia de Usuario | Sprint Para la historia |
 |:----:|:-------:|:-------:|
@@ -24,5 +24,4 @@
 # Reunión Planning Poker
 Link a la grabación ...
 
-# 
-
+# Diseño UI / UX
