@@ -1,6 +1,8 @@
 # Product Backlog
 
 ## Planeación Inicial Para Inception
+[Link al Product Backlog / Project](https://github.com/users/santiagoalarc/projects/2/views/1)
+
 |  ID  | Puntos de Historia de Usuario | Sprint Para la historia |
 |:----:|:-------:|:-------:|
 | [HU01](https://github.com/santiagoalarc/frontVynils/issues/1) | ? | #1 |
