@@ -1,0 +1,1 @@
+Sección principal del Sprint 2
