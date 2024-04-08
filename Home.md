@@ -5,7 +5,8 @@
 * [Daily #1 - Abril 7](https://youtu.be/HwcXydN-70Y)
 
 # Reglas de Trabajo
-* Anotar...
+
+En el [Contrato Grupal del Team 17](https://github.com/santiagoalarc/frontVynils/files/14900087/contrato_grupal_team_17.pdf) se puede encontrar el documento con las reglas de trabajo, acuerdos y metodología de trabajo.
 
 ## Secciones
 * [Inception](Inception)
