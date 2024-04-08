@@ -5,8 +5,8 @@
 
 |  ID  | Puntos de Historia de Usuario | Sprint Para la historia |
 |:----:|:-------:|:-------:|
-| [HU01](https://github.com/santiagoalarc/frontVynils/issues/1) | ? | #1 |
-| [HU02](https://github.com/santiagoalarc/frontVynils/issues/2) | ? | #1 |
+| [HU01](https://github.com/santiagoalarc/frontVynils/issues/1) | 8 | #1 |
+| [HU02](https://github.com/santiagoalarc/frontVynils/issues/2) | 8 | #1 |
 | [HU03](https://github.com/santiagoalarc/frontVynils/issues/3) | ? | #1 |
 | [HU04](https://github.com/santiagoalarc/frontVynils/issues/4) | ? | #1 |
 | [HU05](https://github.com/santiagoalarc/frontVynils/issues/5) | ? | #1 |
@@ -25,3 +25,4 @@
 Link a la grabación ...
 
 # Diseño UI / UX
+[WIREFRAME MEDIA FIDELIDAD](https://www.figma.com/file/ClKBIpphWL2n1c4GvVio78/Proyecto-Aplicaciones-Moviles?type=design&node-id=0%3A1&mode=design&t=mCr6VyZ1de2kIZgk-1)
