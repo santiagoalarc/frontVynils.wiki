@@ -22,7 +22,7 @@
 | [HU15]() | ? | |
 
 # Reunión Planning Poker
-Link a la grabación ...
+[Link a la grabación](https://youtu.be/HwcXydN-70Y)
 
 # Diseño UI / UX
 [WIREFRAME MEDIA FIDELIDAD](https://www.figma.com/file/ClKBIpphWL2n1c4GvVio78/Proyecto-Aplicaciones-Moviles?type=design&node-id=0%3A1&mode=design&t=mCr6VyZ1de2kIZgk-1)
