@@ -1,6 +1,9 @@
 # Franja de Reuniones
 * Lunes - [5:30pm, 7pm]
 
+## Reuniones / Dailies
+* [Daily #1 - Abril 7](https://youtu.be/HwcXydN-70Y)
+
 # Reglas de Trabajo
 * Anotar...
 
