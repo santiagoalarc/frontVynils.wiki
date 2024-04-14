@@ -1,10 +1,18 @@
 # Franja de Reuniones
-* Lunes - [5:30pm, 7:00pm]
-* Fines de semana (opcional) - [10:00am, 11:00am]
+- Lunes - [5:30pm, 7:00pm]
+- Fines de semana (opcional) - [10:00am, 11:00am]
 
-## Reuniones / Dailies
-* [Daily #1 - Abril 7](https://youtu.be/HwcXydN-70Y)
-* [Daily #2 - Abril 14](https://youtu.be/jo7M3F8ALJE)
+## Reuniones
+Hemos decidido compilar aquí también las reuniones que hemos realizado para el desarrollo del proyecto. Con tal de que sean más accesibles para su revisión.
+
+| Video | Descripcion |
+|:-:|:-:|
+| [Planning Poker Para Sprint 1 - Inception Phase](https://youtu.be/HwcXydN-70Y) | Se realiza planning poker para el sprint 1 dentro del desarrollo del sprint inception |
+| [Sprint Planning - Sprint 1](https://youtu.be/1F-LrH8EEPw) | Se desarrolla la planeación del sprint 1 como parte del desarrollo del sprint inception |
+
+## Dailies
+- [Daily #1 - Abril 7](https://youtu.be/HwcXydN-70Y)
+- [Daily #2 - Abril 14](https://youtu.be/jo7M3F8ALJE)
 
 # Reglas de Trabajo
 
