@@ -7,12 +7,12 @@
 |:----:|:-------:|:-------:|
 | [HU01](https://github.com/santiagoalarc/frontVynils/issues/1) | 8 | #1 |
 | [HU02](https://github.com/santiagoalarc/frontVynils/issues/2) | 8 | #1 |
-| [HU03](https://github.com/santiagoalarc/frontVynils/issues/3) | ? | #2 |
-| [HU04](https://github.com/santiagoalarc/frontVynils/issues/4) | ? | #2 |
-| [HU05](https://github.com/santiagoalarc/frontVynils/issues/5) | ? | #2 |
-| [HU06](https://github.com/santiagoalarc/frontVynils/issues/6) | ? | #3 |
-| [HU07](https://github.com/santiagoalarc/frontVynils/issues/7) | ? | #3 |
-| [HU08](https://github.com/santiagoalarc/frontVynils/issues/8) | ? | #3 |
+| [HU03](https://github.com/santiagoalarc/frontVynils/issues/3) | 5 | #2 |
+| [HU04](https://github.com/santiagoalarc/frontVynils/issues/4) | 5 | #2 |
+| [HU05](https://github.com/santiagoalarc/frontVynils/issues/5) | 5 | #2 |
+| [HU06](https://github.com/santiagoalarc/frontVynils/issues/6) | 5 | #3 |
+| [HU07](https://github.com/santiagoalarc/frontVynils/issues/7) | 8 | #3 |
+| [HU08](https://github.com/santiagoalarc/frontVynils/issues/8) | 8 | #3 |
 | [HU09]() | ? | |
 | [HU10]() | ? | |
 | [HU11]() | ? | |
