@@ -13,13 +13,6 @@
 | [HU06](https://github.com/santiagoalarc/frontVynils/issues/6) | 5 | #3 |
 | [HU07](https://github.com/santiagoalarc/frontVynils/issues/7) | 8 | #3 |
 | [HU08](https://github.com/santiagoalarc/frontVynils/issues/8) | 8 | #3 |
-| [HU09]() | ? | |
-| [HU10]() | ? | |
-| [HU11]() | ? | |
-| [HU12]() | ? | |
-| [HU13]() | ? | |
-| [HU14]() | ? | |
-| [HU15]() | ? | |
 
 # Reunión Planning Poker
 [Link a la grabación](https://youtu.be/HwcXydN-70Y)
