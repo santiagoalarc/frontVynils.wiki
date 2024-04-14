@@ -6,7 +6,7 @@
 Hemos decidido compilar aquí también las reuniones que hemos realizado para el desarrollo del proyecto. Con tal de que sean más accesibles para su revisión.
 
 | Video | Descripcion |
-|:-:|:-:|
+|:--|:--|
 | [Planning Poker Para Sprint 1 - Inception Phase](https://youtu.be/HwcXydN-70Y) | Se realiza planning poker para el sprint 1 dentro del desarrollo del sprint inception |
 | [Sprint Planning - Sprint 1](https://youtu.be/1F-LrH8EEPw) | Se desarrolla la planeación del sprint 1 como parte del desarrollo del sprint inception |
 
