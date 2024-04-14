@@ -1,8 +1,10 @@
 # Franja de Reuniones
-* Lunes - [5:30pm, 7pm]
+* Lunes - [5:30pm, 7:00pm]
+* Fines de semana (opcional) - [10:00am, 11:00am]
 
 ## Reuniones / Dailies
 * [Daily #1 - Abril 7](https://youtu.be/HwcXydN-70Y)
+* [Daily #2 - Abril 14](https://youtu.be/jo7M3F8ALJE)
 
 # Reglas de Trabajo
 
