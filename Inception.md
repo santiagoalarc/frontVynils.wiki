@@ -23,4 +23,4 @@
 # Retrospectiva
 
 ![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/7548af69-ff85-432a-ae51-702e24c3b754)
-[Enlace de miró](https://miro.com/app/board/uXjVKRPD-ps=/?share_link_id=631174160821)
+[Enlace de miró](https://miro.com/welcomeonboard/YmN2VzNMVE9IY1k5NWtSbGpld3ZMbW5CdGszUHZUdnZ0U2ZDczFqcWdGSVViVTd4bzBlaGk3c2hEdDJ0dGZFTHwzNDU4NzY0NTc3MjkwOTc0Mzc2fDI=?share_link_id=513769519316)
