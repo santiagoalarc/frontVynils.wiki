@@ -9,6 +9,8 @@ Hemos decidido compilar aquí también las reuniones que hemos realizado para el
 |:--|:--|
 | [Planning Poker Para Sprint 1 - Inception Phase](https://youtu.be/HwcXydN-70Y) | Se realiza planning poker para el sprint 1 dentro del desarrollo del sprint inception |
 | [Sprint Planning - Sprint 1](https://youtu.be/1F-LrH8EEPw) | Se desarrolla la planeación del sprint 1 como parte del desarrollo del sprint inception |
+| [Sprint Planning - Sprint 1](https://youtu.be/1F-LrH8EEPw) | Se desarrolla la planeación del sprint 1 como parte del desarrollo del sprint inception |
+| [Retrospectiva Inception](https://youtu.be/-kMZTyhF_N8) | Se desarrolla la reunión para retrospectiva del sprint 0 o Sprint Inception |
 
 ## Dailies
 - [Daily #1 - Abril 7](https://youtu.be/HwcXydN-70Y)
