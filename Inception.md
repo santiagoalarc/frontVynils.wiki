@@ -19,3 +19,8 @@
 
 # Diseño UI / UX
 [WIREFRAME MEDIA FIDELIDAD](https://www.figma.com/file/ClKBIpphWL2n1c4GvVio78/Proyecto-Aplicaciones-Moviles?type=design&node-id=0%3A1&mode=design&t=mCr6VyZ1de2kIZgk-1)
+
+# Retrospectiva
+
+![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/7548af69-ff85-432a-ae51-702e24c3b754)
+[Enlace de miró](https://miro.com/app/board/uXjVKRPD-ps=/?share_link_id=631174160821)
