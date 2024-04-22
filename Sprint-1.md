@@ -9,3 +9,7 @@ https://app.planitpoker.com/room/QvAxHt5aveoTAIP41yDP8hft0mbF2X1Y
 ## Sprint Planning - Sprint 1
 [Sprint Planning - Sprint 1](https://youtu.be/1F-LrH8EEPw)
 
+## Reuniones - Sprint 1
+
+## Documentación - Sprint 1
+
