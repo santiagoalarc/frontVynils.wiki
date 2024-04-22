@@ -11,5 +11,13 @@ https://app.planitpoker.com/room/QvAxHt5aveoTAIP41yDP8hft0mbF2X1Y
 
 ## Reuniones - Sprint 1
 
+
 ## Documentación - Sprint 1
+###Diseño arquitectónico del sistema 
+###Diagrama de Clases
+
+###Diagrama de Componentes
+
+###Estrategia de pruebas
+
 
