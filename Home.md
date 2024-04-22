@@ -15,6 +15,7 @@ Hemos decidido compilar aquí también las reuniones que hemos realizado para el
 ## Dailies
 - [Daily #1 - Abril 7](https://youtu.be/HwcXydN-70Y)
 - [Daily #2 - Abril 14](https://youtu.be/jo7M3F8ALJE)
+- [Daily #3 - Abril 21](https://youtu.be/REt4ENJXvwg)
 
 # Reglas de Trabajo
 
