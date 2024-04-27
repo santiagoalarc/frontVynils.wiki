@@ -14,47 +14,52 @@ https://app.planitpoker.com/room/QvAxHt5aveoTAIP41yDP8hft0mbF2X1Y
 
 ## Documentación - Sprint 1
 
-## Diseño arquitectónico del sistema 
+### Diseño arquitectónico del sistema 
 **Este es el link de los recursos:** [Diagramas](https://drive.google.com/file/d/1K228n6gxWsGkNKGiPvVdLMjqcMKzqSpH/view?usp=sharing)
-### Diagrama de Contexto
+#### Diagrama de Contexto
 ![components-CONTEXTO](https://github.com/santiagoalarc/frontVynils/assets/66458397/f221da42-e38d-4d60-bb21-77b724244c20)
 
-### Diagrama de Asociación
+#### Diagrama de Asociación
 ![components-ASOCIACION](https://github.com/santiagoalarc/frontVynils/assets/66458397/2ebf24b2-6bcd-4981-bbca-eaf154284b57)
 
-### Diagrama de Clases
+#### Diagrama de Clases
 ![components-CLASES](https://github.com/santiagoalarc/frontVynils/assets/66458397/3de97e15-7da7-423f-a99a-8cdfc002b50b)
 
-### Diagrama de Componentes
+#### Diagrama de Componentes
 ![components-COMPONENTES](https://github.com/santiagoalarc/frontVynils/assets/66458397/0a84eb80-5709-4c87-8ebf-80eefefb532a)
 
-### Diagrama de Paquetes
+#### Diagrama de Paquetes
 ![components-PAQUETES](https://github.com/santiagoalarc/frontVynils/assets/66458397/51509339-68d4-494b-9f43-ee0954e6e9fc)
 
-### Modelo de datos
+#### Modelo de datos
 ![components-MODELO DATOS](https://github.com/santiagoalarc/frontVynils/assets/66458397/40a5a827-8a64-4193-a0d3-f5bca784694b)
 
-## Estrategia de pruebas
-### Objetivo
+### Estrategia de pruebas
+#### Objetivo
 
-Realizar la planeación y la estrategia de las siguientes 5 semanas (3 iteraciones) de trabajo designados para el nuevo departamento de Pruebas.
+El objetivo principal de la estrategia es integrar pruebas de extremo a extremo y escenarios de validación de datos en las funcionalidades desarrolladas en Vynils. Esto con la finalidad de cubrir la totalidad del producto conforme se van desarrollando nuevas funcionalidades durante cada iteración, para esto se establecen los siguientes objetivos específicos: 
 
-### Aplicación Bajo Prueba
+* Detectar posibles vulnerabilidades, como errores (Bugs), que puedan aparecer en el desarrollo de Vynils 
+* Alcanzar una cobertura de pruebas de mínimo 80% priorizando las funcionalidades CORE. 
+* Detectar defectos e inconsistencias en la parte funcional de Vynils 
+* Ejecutar pruebas E2E empleando la herramienta Espresso o en su defecto Kraken. 
+
+#### Aplicación Bajo Prueba
 
 La aplicación bajo pruebas sera el presente repositorio que contiene el FrontEnd de la aplicación Vinilos.
 
-### Técnicas a usar
+#### Técnicas a usar
 
 Dentro de la planeación realizada en el documento final, se establece que las técnicas de pruebas serán las siguientes:
 
 - E2E
 - Generación de datos (La estrategia de generación de datos será **Aleatoria**)
 
-### Video
+#### Video
 
 Agregar enlace de ejecución de pruebas
 
-### Anexos
+#### Anexos
 
 - [Documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_tibaquira_uniandes_edu_co/EcOju3yxPLtNtbeCTfo0hEgB741C54z4C4yM3oXkslA_4w?e=AXbgbq)
 
