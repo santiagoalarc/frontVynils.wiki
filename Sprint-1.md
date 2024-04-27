@@ -16,9 +16,9 @@ https://app.planitpoker.com/room/QvAxHt5aveoTAIP41yDP8hft0mbF2X1Y
 
 ## Diseño arquitectónico del sistema 
 
-## Diagrama de Clases
+### Diagrama de Clases
 
-## Diagrama de Componentes
+### Diagrama de Componentes
 
 ## Estrategia de pruebas
 ### Objetivo
