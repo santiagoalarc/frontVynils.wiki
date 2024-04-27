@@ -10,7 +10,8 @@ https://app.planitpoker.com/room/QvAxHt5aveoTAIP41yDP8hft0mbF2X1Y
 [Sprint Planning - Sprint 1](https://youtu.be/1F-LrH8EEPw)
 
 ## Reuniones - Sprint 1
-
+* [Daily #3 - Abril 21](https://youtu.be/REt4ENJXvwg)
+* [Daily #4 - Abril 26](https://youtu.be/x4-rflbgg1A)
 
 ## Documentación - Sprint 1
 
