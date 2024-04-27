@@ -24,7 +24,7 @@ Hemos decidido compilar aquí también las reuniones que hemos realizado para el
 
 En el [Contrato Grupal del Team 17](https://github.com/santiagoalarc/frontVynils/files/14900087/contrato_grupal_team_17.pdf) se puede encontrar el documento con las reglas de trabajo, acuerdos y metodología de trabajo.
 
-## Secciones
+# Secciones de la Wiki
 * [Inception](Inception)
 * [Sprint 1](Sprint-1)
 * [Sprint 2](Sprint-2)
