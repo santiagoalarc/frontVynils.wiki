@@ -15,10 +15,24 @@ https://app.planitpoker.com/room/QvAxHt5aveoTAIP41yDP8hft0mbF2X1Y
 ## Documentación - Sprint 1
 
 ## Diseño arquitectónico del sistema 
+**Este es el link de los recursos:** [Diagramas](https://drive.google.com/file/d/1K228n6gxWsGkNKGiPvVdLMjqcMKzqSpH/view?usp=sharing)
+### Diagrama de Contexto
+![components-CONTEXTO](https://github.com/santiagoalarc/frontVynils/assets/66458397/f221da42-e38d-4d60-bb21-77b724244c20)
+
+### Diagrama de Asociación
+![components-ASOCIACION](https://github.com/santiagoalarc/frontVynils/assets/66458397/2ebf24b2-6bcd-4981-bbca-eaf154284b57)
 
 ### Diagrama de Clases
+![components-CLASES](https://github.com/santiagoalarc/frontVynils/assets/66458397/3de97e15-7da7-423f-a99a-8cdfc002b50b)
 
 ### Diagrama de Componentes
+![components-COMPONENTES](https://github.com/santiagoalarc/frontVynils/assets/66458397/0a84eb80-5709-4c87-8ebf-80eefefb532a)
+
+### Diagrama de Paquetes
+![components-PAQUETES](https://github.com/santiagoalarc/frontVynils/assets/66458397/51509339-68d4-494b-9f43-ee0954e6e9fc)
+
+### Modelo de datos
+![components-MODELO DATOS](https://github.com/santiagoalarc/frontVynils/assets/66458397/40a5a827-8a64-4193-a0d3-f5bca784694b)
 
 ## Estrategia de pruebas
 ### Objetivo
