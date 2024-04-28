@@ -57,8 +57,7 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 - Generación de datos (La estrategia de generación de datos será **Aleatoria**)
 
 #### Video
-
-Agregar enlace de ejecución de pruebas
+[Enlace video ejecución de pruebas](https://youtu.be/4QY9XiR8GOA)
 
 #### Anexos
 
