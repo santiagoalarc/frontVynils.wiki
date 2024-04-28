@@ -36,6 +36,8 @@ https://app.planitpoker.com/room/QvAxHt5aveoTAIP41yDP8hft0mbF2X1Y
 ![components-MODELO DATOS](https://github.com/santiagoalarc/frontVynils/assets/66458397/40a5a827-8a64-4193-a0d3-f5bca784694b)
 
 ### Estrategia de pruebas
+**Las pruebas estan alojadas en com.example.frontVynils:androidTest/ui**
+
 #### Objetivo
 
 El objetivo principal de la estrategia es integrar pruebas de extremo a extremo y escenarios de validación de datos en las funcionalidades desarrolladas en Vynils. Esto con la finalidad de cubrir la totalidad del producto conforme se van desarrollando nuevas funcionalidades durante cada iteración, para esto se establecen los siguientes objetivos específicos: 
