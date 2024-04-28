@@ -18,7 +18,7 @@ https://app.planitpoker.com/room/QvAxHt5aveoTAIP41yDP8hft0mbF2X1Y
 ### Diseño arquitectónico del sistema 
 **Este es el link de los recursos:** [Diagramas](https://drive.google.com/file/d/1K228n6gxWsGkNKGiPvVdLMjqcMKzqSpH/view?usp=sharing)
 #### Diagrama de Contexto
-![components-CONTEXTO](https://github.com/santiagoalarc/frontVynils/assets/66458397/f221da42-e38d-4d60-bb21-77b724244c20)
+![components-CONTEXTO (1)](https://github.com/santiagoalarc/frontVynils/assets/66458397/b1b2b67e-d162-45d0-8e1c-a07c5923b0c2)
 
 #### Diagrama de Asociación
 ![components-ASOCIACION](https://github.com/santiagoalarc/frontVynils/assets/66458397/2ebf24b2-6bcd-4981-bbca-eaf154284b57)
