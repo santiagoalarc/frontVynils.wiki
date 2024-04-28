@@ -58,8 +58,12 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 - E2E
 - Generación de datos (La estrategia de generación de datos será **Aleatoria**)
 
-#### Video
-[Enlace video ejecución de pruebas](https://youtu.be/4QY9XiR8GOA)
+
+#### Resultados obtenidos (Video)
+
+* [Enlace video ejecución de pruebas](https://youtu.be/4QY9XiR8GOA)
+
+* Errores encontrados: [Bug1](https://github.com/santiagoalarc/frontVynils/issues/36)
 
 #### Anexos
 
