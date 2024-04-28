@@ -63,6 +63,8 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 
 * [Enlace video ejecución de pruebas](https://youtu.be/4QY9XiR8GOA)
 
+![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/690bcdc6-48fd-40e2-9124-130c28640d62)
+
 * Errores encontrados: [Bug1](https://github.com/santiagoalarc/frontVynils/issues/36)
 
 #### Anexos
