@@ -19,6 +19,22 @@ Como parte de nuestro proceso de mejora continua, hemos identificado la necesida
 * [Retrospectiva Sprint 1](https://youtu.be/GBegSLewbf8)
 * [Daily #5 - Mayo 4](https://youtu.be/hYWbrEwW3BM)
 
+## Diseño arquitectónico del sistema 
+**Este es el link de los recursos:** 
+### Diagrama de Contexto
+![components-CONTEXTO (1)](https://github.com/santiagoalarc/frontVynils/assets/66458397/b1b2b67e-d162-45d0-8e1c-a07c5923b0c2)
+
+### Diagrama de Asociación
+![components-ASOCIACION](https://github.com/santiagoalarc/frontVynils/assets/66458397/2ebf24b2-6bcd-4981-bbca-eaf154284b57)
+
+### Diagrama de Clases
+![components-CLASES](https://github.com/santiagoalarc/frontVynils/assets/66458397/3de97e15-7da7-423f-a99a-8cdfc002b50b)
+
+### Diagrama de Componentes
+
+### Diagrama de Paquetes
+
+### Modelo de datos
 
 
 
