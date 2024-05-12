@@ -36,5 +36,16 @@ Como parte de nuestro proceso de mejora continua, hemos identificado la necesida
 
 ### Modelo de datos
 
+### Microoptimizaciones
 
+En el proyecto de Android, recientemente se realizaron microoptimizaciones que se centraron en mejorar la eficiencia y el rendimiento del código. Estas optimizaciones abarcaron dos áreas principales: la eliminación de recursos no utilizados y la modificación del ciclo de procesamiento de respuestas del servidor.
+
+En primer lugar, se llevó a cabo la revisión de los recursos del proyecto para identificar y eliminar aquellos que no estaban siendo utilizados. Esto incluyó recursos de diseño, imágenes, archivos de código y cualquier otro elemento que no contribuyera activamente al funcionamiento de la aplicación. La eliminación de estos recursos no solo redujo el tamaño total de la aplicación, sino que también mejoró la eficiencia del proceso de compilación y la velocidad de carga. Para la eliminación de las importaciones no implementadas se uso la herramienta del IDE el cual consistía en dar clic derecho en el folder app, y luego seleccionar la opción de optimizar importaciones. 
+
+En segundo lugar, se optimizó el ciclo de procesamiento de respuestas del servidor. Se identificó que la variable ítem, utilizada en un ciclo for para procesar los elementos de la respuesta del servidor, tenía un corto tiempo de vida y estaba ocupando memoria innecesaria. Para abordar este problema, se extrajo la variable ítem del ciclo for y se reemplazó con un único objeto en memoria que cambiaba de valor instantáneamente a medida que se procesaban los elementos de la respuesta. Este enfoque permitió utilizar un solo espacio de memoria de manera más eficiente y acceder a las propiedades del objeto mediante métodos, en lugar de crear múltiples variables con un tiempo de vida corto.
+
+![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/a65fb1d0-2dab-4bca-8e30-fbae979a3a5f)
+
+
+Estas microoptimizaciones no solo mejoraron el rendimiento general de la aplicación, sino que también sentaron las bases para un código más limpio, eficiente y fácil de mantener en el futuro. La atención a estos detalles a nivel de código ha contribuido significativamente a la experiencia del usuario y al éxito del proyecto en su conjunto.
 
