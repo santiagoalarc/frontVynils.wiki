@@ -12,7 +12,10 @@ Como parte de nuestro proceso de mejora continua, hemos identificado la necesida
 
 ## Burndown chart del sprint 1
 
-<img width="361" alt="image" src="https://github.com/santiagoalarc/frontVynils/assets/139934363/896957b5-e57d-4fe3-962b-081d03450243">
+<img width="1021" alt="image" src="https://github.com/santiagoalarc/frontVynils/assets/139934363/896957b5-e57d-4fe3-962b-081d03450243">
+<img width="1021" alt="Screenshot 2024-05-12 at 3 18 28 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/ebd71f45-1949-4d3f-99aa-0c7f68da8d73">
+<img width="1021" alt="Screenshot 2024-05-12 at 3 17 58 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/759c80ff-ad41-4e05-8fd7-76add6ba54dc">
+
 
 ## Reuniones Sprint 2
 
