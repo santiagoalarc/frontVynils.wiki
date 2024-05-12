@@ -10,10 +10,10 @@ En la ceremonia de retrospectiva, hemos alcanzado conclusiones positivas sobre n
 
 Como parte de nuestro proceso de mejora continua, hemos identificado la necesidad de establecer una reunión sincrónica de forma regular para mantenernos alineados y abordar cualquier desafío de manera oportuna. Por lo tanto, hemos decidido crear la Reunión sincrónica los jueves a las 7pm (o un día antes), con el fin de facilitar la coordinación y la comunicación efectiva entre todos los miembros del equipo. Estamos seguros de que esta práctica nos ayudará a mantenernos en la misma página y a seguir alcanzando nuestros objetivos de manera exitosa.
 
-## Burndown chart del sprint 1
+## Charts Sprint 1
 
 <img width="1021" alt="image" src="https://github.com/santiagoalarc/frontVynils/assets/139934363/896957b5-e57d-4fe3-962b-081d03450243">
-<img width="1021" alt="Screenshot 2024-05-12 at 3 18 28 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/ebd71f45-1949-4d3f-99aa-0c7f68da8d73">
+<img width="1021" alt="Screenshot 2024-05-12 at 3 21 44 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/137e65f7-86ff-4bfb-ac87-05f96bfd2ebd">
 <img width="1021" alt="Screenshot 2024-05-12 at 3 17 58 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/759c80ff-ad41-4e05-8fd7-76add6ba54dc">
 
 
@@ -42,7 +42,7 @@ Como parte de nuestro proceso de mejora continua, hemos identificado la necesida
 #### Modelo de datos
 ![components-MODELO DATOS](https://github.com/santiagoalarc/frontVynils/assets/66458397/40a5a827-8a64-4193-a0d3-f5bca784694b)
 
-### Microoptimizaciones
+## Microoptimizaciones
 
 En el proyecto de Android, recientemente se realizaron microoptimizaciones que se centraron en mejorar la eficiencia y el rendimiento del código. Estas optimizaciones abarcaron dos áreas principales: la eliminación de recursos no utilizados y la modificación del ciclo de procesamiento de respuestas del servidor.
 
@@ -55,7 +55,7 @@ En segundo lugar, se optimizó el ciclo de procesamiento de respuestas del servi
 
 Estas microoptimizaciones no solo mejoraron el rendimiento general de la aplicación, sino que también sentaron las bases para un código más limpio, eficiente y fácil de mantener en el futuro. La atención a estos detalles a nivel de código ha contribuido significativamente a la experiencia del usuario y al éxito del proyecto en su conjunto.
 
-### Estrategia de pruebas
+## Estrategia de pruebas
 **Las pruebas estan alojadas en com.example.frontVynils:androidTest/ui**
 
 #### Objetivo
