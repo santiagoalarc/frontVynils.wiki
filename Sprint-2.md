@@ -52,3 +52,38 @@ En segundo lugar, se optimizó el ciclo de procesamiento de respuestas del servi
 
 Estas microoptimizaciones no solo mejoraron el rendimiento general de la aplicación, sino que también sentaron las bases para un código más limpio, eficiente y fácil de mantener en el futuro. La atención a estos detalles a nivel de código ha contribuido significativamente a la experiencia del usuario y al éxito del proyecto en su conjunto.
 
+### Estrategia de pruebas
+**Las pruebas estan alojadas en com.example.frontVynils:androidTest/ui**
+
+#### Objetivo
+
+El objetivo principal de la estrategia es integrar pruebas de extremo a extremo y escenarios de validación de datos en las funcionalidades desarrolladas en Vynils. Esto con la finalidad de cubrir la totalidad del producto conforme se van desarrollando nuevas funcionalidades durante cada iteración, para esto se establecen los siguientes objetivos específicos: 
+
+* Detectar posibles vulnerabilidades, como errores (Bugs), que puedan aparecer en el desarrollo de Vynils 
+* Alcanzar una cobertura de pruebas de mínimo 80% priorizando las funcionalidades CORE. 
+* Detectar defectos e inconsistencias en la parte funcional de Vynils 
+* Ejecutar pruebas E2E empleando la herramienta Espresso o en su defecto Kraken. 
+
+#### Aplicación Bajo Prueba
+
+La aplicación bajo pruebas sera el presente repositorio que contiene el FrontEnd de la aplicación Vinilos.
+
+#### Técnicas a usar
+
+Dentro de la planeación realizada en el documento final, se establece que las técnicas de pruebas serán las siguientes:
+
+- E2E
+- Generación de datos (La estrategia de generación de datos será **Aleatoria**)
+
+
+#### Resultados obtenidos (Video)
+
+* [Enlace video ejecución de pruebas](https://youtu.be/4QY9XiR8GOA)
+
+![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/690bcdc6-48fd-40e2-9124-130c28640d62)
+
+* Errores encontrados: [Bug1](https://github.com/santiagoalarc/frontVynils/issues/36)
+
+#### Anexos
+
+- [Documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_tibaquira_uniandes_edu_co/EcOju3yxPLtNtbeCTfo0hEgB741C54z4C4yM3oXkslA_4w?e=AXbgbq)
