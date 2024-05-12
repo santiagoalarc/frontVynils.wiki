@@ -21,20 +21,23 @@ Como parte de nuestro proceso de mejora continua, hemos identificado la necesida
 
 ## Diseño arquitectónico del sistema 
 **Este es el link de los recursos:** 
-### Diagrama de Contexto
+#### Diagrama de Contexto
 ![components-CONTEXTO (1)](https://github.com/santiagoalarc/frontVynils/assets/66458397/b1b2b67e-d162-45d0-8e1c-a07c5923b0c2)
 
-### Diagrama de Asociación
+#### Diagrama de Asociación
 ![components-ASOCIACION](https://github.com/santiagoalarc/frontVynils/assets/66458397/2ebf24b2-6bcd-4981-bbca-eaf154284b57)
 
-### Diagrama de Clases
+#### Diagrama de Clases
 ![components-CLASES](https://github.com/santiagoalarc/frontVynils/assets/66458397/3de97e15-7da7-423f-a99a-8cdfc002b50b)
 
-### Diagrama de Componentes
+#### Diagrama de Componentes
+![components-COMPONENTES](https://github.com/santiagoalarc/frontVynils/assets/66458397/0a84eb80-5709-4c87-8ebf-80eefefb532a)
 
-### Diagrama de Paquetes
+#### Diagrama de Paquetes
+![components-PAQUETES](https://github.com/santiagoalarc/frontVynils/assets/66458397/51509339-68d4-494b-9f43-ee0954e6e9fc)
 
-### Modelo de datos
+#### Modelo de datos
+![components-MODELO DATOS](https://github.com/santiagoalarc/frontVynils/assets/66458397/40a5a827-8a64-4193-a0d3-f5bca784694b)
 
 ### Microoptimizaciones
 
