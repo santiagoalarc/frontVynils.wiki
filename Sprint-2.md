@@ -11,9 +11,28 @@ Como parte de nuestro proceso de mejora continua, hemos identificado la necesida
 ## Charts Sprint 1
 
 <img width="1021" alt="image" src="https://github.com/santiagoalarc/frontVynils/assets/139934363/896957b5-e57d-4fe3-962b-081d03450243">
-<img width="1021" alt="Screenshot 2024-05-12 at 3 21 44 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/137e65f7-86ff-4bfb-ac87-05f96bfd2ebd">
-<img width="1021" alt="Screenshot 2024-05-12 at 3 17 58 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/759c80ff-ad41-4e05-8fd7-76add6ba54dc">
 
+#### Analisis Burndown Chart
+
+En este burndown chart generado del sprint anterior se puede evidenciar que se completo en su totalidad del trabajo planificado para ser desarrollado durante el sprint, hasta el momento no se han identificado riesgos que puedan entorpecer los tiempos de desarrollo, ademas se identifican patrones de trabajo donde el esfuerzo del equipo se incrementa conforme el sprint va terminando.
+
+<img width="1021" alt="Screenshot 2024-05-12 at 3 21 44 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/137e65f7-86ff-4bfb-ac87-05f96bfd2ebd">
+<img width="1023" alt="Screenshot 2024-05-12 at 3 18 28 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/bcba9829-e77a-4ca7-9449-61551c4f04b8">
+
+#### Analisis Velocity Chart
+
+Los gráficos de velocidad revelan que la carga de trabajo ha sido congruente con los requerimientos previstos para el sprint, y si las estimaciones de la velocidad del equipo y el desarrollo de las historias de usuario han sido adecuadas en relación al esfuerzo requerido.
+
+Por otro lado, se puede evidenciar que la carga de trabajo designada durante los sprints ha sido consistente a lo largo de estas dos primeras iteraciones.
+
+#### Reflexion
+La culminación exitosa de la primera iteración del proyecto es un hito significativo, marcado por una cuidadosa planificación y una ejecución impecable. Los cálculos meticulosos de recursos, tiempos y esfuerzos han sido precisos, lo que ha sido posible gracias a la profunda comprensión del proyecto en curso. Esta comprensión se ha forjado a través de una combinación de experiencia técnica y una inquebrantable dedicación por parte del equipo.
+
+El éxito de la estimación del sprint es el resultado directo de la colaboración sin fisuras entre los miembros del equipo. La comunicación efectiva ha sido una piedra angular, permitiendo una alineación perfecta de objetivos y una distribución eficiente de tareas. Además, el ambiente de trabajo positivo y estimulante ha fomentado la creatividad y la productividad, impulsando al equipo hacia el logro de sus metas.
+
+Destacar el papel fundamental de la adaptabilidad del equipo es crucial. A lo largo del sprint, se han enfrentado a desafíos y cambios inesperados, pero han demostrado una notable capacidad para ajustarse y encontrar soluciones efectivas. Esta flexibilidad ha sido clave para mantener el impulso y superar cualquier obstáculo que se haya presentado en el camino hacia el éxito.
+
+En resumen, la conclusión exitosa de esta primera etapa del proyecto es el resultado de un trabajo arduo, una colaboración excepcional y una mentalidad centrada en la excelencia. Este logro sienta una base sólida para futuras iteraciones, demostrando la capacidad del equipo para enfrentar cualquier desafío con determinación y confianza.
 
 ## Reuniones Sprint 2
 
