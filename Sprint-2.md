@@ -36,8 +36,9 @@ En resumen, la conclusión exitosa de esta primera etapa del proyecto es el resu
 
 ## Reuniones Sprint 2
 
-* [Retrospectiva Sprint 1](https://youtu.be/GBegSLewbf8)
-* [Daily #5 - Mayo 4](https://youtu.be/hYWbrEwW3BM)
+- [Retrospectiva Sprint 1](https://youtu.be/GBegSLewbf8)
+- [Daily #5 - Mayo 4](https://youtu.be/hYWbrEwW3BM)
+- [Daily #6 - Mayo 12](https://youtu.be/OQaoP2dFOMU)
 
 ## Diseño arquitectónico del sistema 
 **Este es el link de los recursos:** 
@@ -59,7 +60,7 @@ En resumen, la conclusión exitosa de esta primera etapa del proyecto es el resu
 #### Modelo de datos
 ![components-MODELO DATOS](https://github.com/santiagoalarc/frontVynils/assets/66458397/40a5a827-8a64-4193-a0d3-f5bca784694b)
 
-## Microoptimizaciones
+## Micro-optimizaciones
 
 En el proyecto de Android, recientemente se realizaron microoptimizaciones que se centraron en mejorar la eficiencia y el rendimiento del código. Estas optimizaciones abarcaron dos áreas principales: la eliminación de recursos no utilizados y la modificación del ciclo de procesamiento de respuestas del servidor.
 
