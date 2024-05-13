@@ -115,3 +115,33 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 #### Anexos
 
 - [Documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_tibaquira_uniandes_edu_co/EcOju3yxPLtNtbeCTfo0hEgB741C54z4C4yM3oXkslA_4w?e=AXbgbq)
+
+## Perfilamiento y desempeño
+
+### Sprint 1
+
+**Rendimiento**
+
+<img width="1448" alt="Screenshot 2024-05-13 at 1 35 50 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/fd1e923c-7efe-4362-bc2d-5ac24e294039">
+
+**Pruebas**
+
+<img width="802" alt="Screenshot 2024-05-13 at 1 34 56 AM"
+ src="https://github.com/santiagoalarc/frontVynils/assets/66458397/7c1fc962-a323-4996-a723-d82e8f8584a4">
+
+### Sprint 2
+
+**Rendimiento**
+
+<img width="1450" alt="Screenshot 2024-05-13 at 1 36 02 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/51ade321-6ce0-4d98-9703-089772138af7">
+
+**Pruebas**
+
+<img width="827" alt="Screenshot 2024-05-13 at 1 33 02 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/949e6b9c-bc5b-44f5-b0d6-8c68d89a4bf5">
+
+### Analisis
+Durante el proceso de perfilamiento de la aplicación, se llevó a cabo una evaluación exhaustiva del rendimiento del software durante una actualización. Este proceso no solo implicó la implementación de mejoras generales, sino también la adopción de micro-optimizaciones específicas. Entre estas últimas se incluyeron la revisión y optimización de las importaciones en todo el proyecto, así como la implementación de estrategias de caché en escenarios que lo requerían.
+
+Se puede evidenciar que el consumo de recursos es muy similar entre los dos sprints pese a que la plataforma a crecido exponencialmente durante la segunda iteracion acogiendo dos nuevas funcionalidades (Coleccionistas y artistas), por ende se puede conculir que las buenas practicas para mejorar el consumo de memoria y las micro-optimizaciones mejoraron el desempeño del sistema.
+
+Ademas, el tiempo de ejecucion de las pruebas se vio reducido en un 25% y el consumo de memoria pese a que se ha mantenido en niveles similares este en menos ocasiones se reduce a 0% otorgando un tiempo de respuesta mas rapido de la app.
