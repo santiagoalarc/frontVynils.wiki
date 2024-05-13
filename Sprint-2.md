@@ -99,11 +99,18 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 
 #### Resultados obtenidos (Video)
 
-* [Enlace video ejecución de pruebas](https://youtu.be/4QY9XiR8GOA)
+* [Enlace video ejecución de pruebas SPRINT 1](https://youtu.be/4QY9XiR8GOA)
 
 ![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/690bcdc6-48fd-40e2-9124-130c28640d62)
 
-* Errores encontrados: [Bug1](https://github.com/santiagoalarc/frontVynils/issues/36)
+[Enlace video ejecucion de pruebas SPRINT 2](https://youtu.be/GtULAUzZO2M)
+
+<img width="1728" alt="Screenshot 2024-05-13 at 1 14 44 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/f35b2220-383f-4710-b771-a53f179784ea">
+
+* Errores encontrados: 
+[Bug1](https://github.com/santiagoalarc/frontVynils/issues/36)
+[Bug2](https://github.com/santiagoalarc/frontVynils/issues/49)
+
 
 #### Anexos
 
