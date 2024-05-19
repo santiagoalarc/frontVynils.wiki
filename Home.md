@@ -12,6 +12,8 @@ Hemos decidido compilar aquí también las reuniones que hemos realizado para el
 | [Sprint Planning - Sprint 1](https://youtu.be/1F-LrH8EEPw) | Se desarrolla la planeación del sprint 1 como parte del desarrollo del sprint inception |
 | [Retrospectiva Inception](https://youtu.be/-kMZTyhF_N8) | Se desarrolla la reunión para retrospectiva del sprint 0 o Sprint Inception |
 | [Retrospectiva Sprint 1](https://youtu.be/GBegSLewbf8) | Se desarrolla la reunión para retrospectiva del sprint 1 |
+| [Retrospectiva Sprint 2](https://youtu.be/pK1c33lbuK4) | Se desarrolla la reunión para retrospectiva del sprint 2 |
+
 
 ## Dailies
 - [Daily #1 - Abril 7](https://youtu.be/HwcXydN-70Y)
@@ -20,6 +22,8 @@ Hemos decidido compilar aquí también las reuniones que hemos realizado para el
 - [Daily #4 - Abril 26](https://youtu.be/x4-rflbgg1A)
 - [Daily #5 - Mayo 4](https://youtu.be/hYWbrEwW3BM)
 - [Daily #6 - Mayo 12](https://youtu.be/OQaoP2dFOMU)
+- [Daily #7 - Mayo 18](https://youtu.be/7x_UWE9Zk_M)
+
 
 <small>Nota: El formato de tiempo de teams está alineado con UTC, Colombia está en GMT-5</small>
 
