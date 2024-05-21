@@ -68,7 +68,7 @@ En la ceremonia de retrospectiva, hemos alcanzado conclusiones positivas sobre n
 Como parte de nuestro proceso de mejora continua, hemos identificado la necesidad de establecer una reunión sincrónica de forma regular para mantenernos alineados y abordar cualquier desafío de manera oportuna. Por lo tanto, hemos decidido crear la Reunión sincrónica los jueves a las 7pm (o un día antes), con el fin de facilitar la coordinación y la comunicación efectiva entre todos los miembros del equipo. Estamos seguros de que esta práctica nos ayudará a mantenernos en la misma página y a seguir alcanzando nuestros objetivos de manera exitosa.
 
 ## Charts
-### SPRINT 1 / 2
+### SPRINT 1
 <img width="1021" alt="image" src="https://github.com/santiagoalarc/frontVynils/assets/139934363/896957b5-e57d-4fe3-962b-081d03450243">
 
 #### Analisis Burndown Chart
@@ -91,10 +91,18 @@ Destacar el papel fundamental de la adaptabilidad del equipo es crucial. A lo la
 
 En resumen, la conclusión exitosa de esta primera etapa del proyecto es el resultado de un trabajo arduo, una colaboración excepcional y una mentalidad centrada en la excelencia. Este logro sienta una base sólida para futuras iteraciones, demostrando la capacidad del equipo para enfrentar cualquier desafío con determinación y confianza.
 
+### SPRINT 2
+#### Analisis Velocity Chart
+<img width="1030" alt="Screenshot 2024-05-21 at 9 47 37 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/36087faa-ff0b-41f6-8834-1a3fbc6c3a5e">
+
+<img width="1026" alt="Screenshot 2024-05-21 at 9 48 32 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/f5a3684d-0a38-4541-88cb-7a573c18195d">
+
+#### Reflexion
+
 ## Documentacion
 ### SPRINT 1 / 2
 #### Diseño arquitectónico del sistema 
-**Este es el link de los recursos:** 
+[Este es el link de los recursos](https://drive.google.com/file/d/1K228n6gxWsGkNKGiPvVdLMjqcMKzqSpH/view?usp=drive_link)
 
 #### Diagrama de Contexto
 ![components-CONTEXTO (1)](https://github.com/santiagoalarc/frontVynils/assets/66458397/b1b2b67e-d162-45d0-8e1c-a07c5923b0c2)
