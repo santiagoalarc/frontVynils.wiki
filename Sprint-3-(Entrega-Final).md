@@ -132,7 +132,7 @@ En resumen, Nuevamente: "el éxito de esta segunda iteración es un reflejo del 
 ![components-MODELO DATOS](https://github.com/santiagoalarc/frontVynils/assets/66458397/40a5a827-8a64-4193-a0d3-f5bca784694b)
 
 ## Micro-optimizaciones
-### SPRINT 1
+### SPRINT 1/2
 En el proyecto de Android, recientemente se realizaron microoptimizaciones que se centraron en mejorar la eficiencia y el rendimiento del código. Estas optimizaciones abarcaron dos áreas principales: la eliminación de recursos no utilizados y la modificación del ciclo de procesamiento de respuestas del servidor.
 
 En primer lugar, se llevó a cabo la revisión de los recursos del proyecto para identificar y eliminar aquellos que no estaban siendo utilizados. Esto incluyó recursos de diseño, imágenes, archivos de código y cualquier otro elemento que no contribuyera activamente al funcionamiento de la aplicación. La eliminación de estos recursos no solo redujo el tamaño total de la aplicación, sino que también mejoró la eficiencia del proceso de compilación y la velocidad de carga. Para la eliminación de las importaciones no implementadas se uso la herramienta del IDE el cual consistía en dar clic derecho en el folder app, y luego seleccionar la opción de optimizar importaciones. 
@@ -142,7 +142,7 @@ En segundo lugar, se optimizó el ciclo de procesamiento de respuestas del servi
 ![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/a65fb1d0-2dab-4bca-8e30-fbae979a3a5f)
 
 Estas microoptimizaciones no solo mejoraron el rendimiento general de la aplicación, sino que también sentaron las bases para un código más limpio, eficiente y fácil de mantener en el futuro. La atención a estos detalles a nivel de código ha contribuido significativamente a la experiencia del usuario y al éxito del proyecto en su conjunto.
-### SPRINT 2
+### SPRINT 3
 
 ## Estrategia de pruebas
 **Las pruebas estan alojadas en com.example.frontVynils:androidTest/ui**
@@ -221,5 +221,3 @@ Durante el proceso de perfilamiento de la aplicación, se llevó a cabo una eval
 Se puede evidenciar que el consumo de recursos es muy similar entre los dos sprints pese a que la plataforma a crecido exponencialmente durante la segunda iteracion acogiendo dos nuevas funcionalidades (Coleccionistas y artistas), por ende se puede conculir que las buenas practicas para mejorar el consumo de memoria y las micro-optimizaciones mejoraron el desempeño del sistema.
 
 Ademas, el tiempo de ejecucion de las pruebas se vio reducido en un 25% y el consumo de memoria pese a que se ha mantenido en niveles similares este en menos ocasiones se reduce a 0% otorgando un tiempo de respuesta mas rapido de la app.
-
-## SPRINT 3 ENTREGA FINAL
