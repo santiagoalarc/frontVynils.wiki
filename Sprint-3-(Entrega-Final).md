@@ -92,12 +92,21 @@ Destacar el papel fundamental de la adaptabilidad del equipo es crucial. A lo la
 En resumen, la conclusión exitosa de esta primera etapa del proyecto es el resultado de un trabajo arduo, una colaboración excepcional y una mentalidad centrada en la excelencia. Este logro sienta una base sólida para futuras iteraciones, demostrando la capacidad del equipo para enfrentar cualquier desafío con determinación y confianza.
 
 ### SPRINT 2
-#### Analisis Velocity Chart
 <img width="1030" alt="Screenshot 2024-05-21 at 9 47 37 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/36087faa-ff0b-41f6-8834-1a3fbc6c3a5e">
 
 <img width="1026" alt="Screenshot 2024-05-21 at 9 48 32 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/f5a3684d-0a38-4541-88cb-7a573c18195d">
 
+#### Analisis Velocity Chart
+Los gráficos de velocidad muestran que la carga de trabajo ha sido coherente con los requerimientos previstos para este penultimo sprint, indicando que los calculos de velocidad del equipo y el desarrollo / Estimaciones de las historias de usuario han sido adecuadas en relación al esfuerzo necesario.Además, se puede observar que la carga de trabajo asignada durante los sprints ha sido consistente a lo largo de todas las iteraciones hasta el momento.
+
 #### Reflexion
+La segunda iteración del sprint ha concluido con éxito, al igual que las anteriores, y el feedback proporcionado por el Product Owner (PO) ha sido satisfactorio. Las estimaciones y la distribución de cargas de trabajo han sido adecuadas, y la velocidad de trabajo, junto con el tiempo estimado para cada integrante del equipo, ha sido congruente con las expectativas.
+
+Gracias a una planificación minuciosa y al arduo trabajo del equipo, se ha logrado entregar nuevamente valor al cliente durante esta iteración. La coordinación y la eficiencia en la ejecución de las tareas asignadas han permitido alcanzar los objetivos establecidos. Además, la comunicación efectiva entre los miembros del equipo y el PO ha facilitado la alineación de las metas y la resolución de cualquier inconveniente surgido durante el proceso.
+
+La adaptabilidad del equipo ha sido fundamental para enfrentar los desafíos y cambios inesperados, demostrando una notable capacidad para ajustarse y encontrar soluciones eficaces. Este enfoque flexible y proactivo ha sido clave para mantener el impulso y asegurar que se cumplan los compromisos adquiridos con el cliente.
+
+En resumen, Nuevamente: "el éxito de esta segunda iteración es un reflejo del esfuerzo constante y la colaboración excepcional del equipo. La consistencia en la entrega de valor y la satisfacción del cliente establecen una base sólida para las futuras iteraciones, reforzando la confianza en la capacidad del equipo para superar cualquier desafío con determinación y excelencia."
 
 ## Documentacion
 ### SPRINT 1 / 2
@@ -122,8 +131,8 @@ En resumen, la conclusión exitosa de esta primera etapa del proyecto es el resu
 #### Modelo de datos
 ![components-MODELO DATOS](https://github.com/santiagoalarc/frontVynils/assets/66458397/40a5a827-8a64-4193-a0d3-f5bca784694b)
 
-#### Micro-optimizaciones
-
+## Micro-optimizaciones
+### SPRINT 1
 En el proyecto de Android, recientemente se realizaron microoptimizaciones que se centraron en mejorar la eficiencia y el rendimiento del código. Estas optimizaciones abarcaron dos áreas principales: la eliminación de recursos no utilizados y la modificación del ciclo de procesamiento de respuestas del servidor.
 
 En primer lugar, se llevó a cabo la revisión de los recursos del proyecto para identificar y eliminar aquellos que no estaban siendo utilizados. Esto incluyó recursos de diseño, imágenes, archivos de código y cualquier otro elemento que no contribuyera activamente al funcionamiento de la aplicación. La eliminación de estos recursos no solo redujo el tamaño total de la aplicación, sino que también mejoró la eficiencia del proceso de compilación y la velocidad de carga. Para la eliminación de las importaciones no implementadas se uso la herramienta del IDE el cual consistía en dar clic derecho en el folder app, y luego seleccionar la opción de optimizar importaciones. 
@@ -133,6 +142,7 @@ En segundo lugar, se optimizó el ciclo de procesamiento de respuestas del servi
 ![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/a65fb1d0-2dab-4bca-8e30-fbae979a3a5f)
 
 Estas microoptimizaciones no solo mejoraron el rendimiento general de la aplicación, sino que también sentaron las bases para un código más limpio, eficiente y fácil de mantener en el futuro. La atención a estos detalles a nivel de código ha contribuido significativamente a la experiencia del usuario y al éxito del proyecto en su conjunto.
+### SPRINT 2
 
 ## Estrategia de pruebas
 **Las pruebas estan alojadas en com.example.frontVynils:androidTest/ui**
