@@ -3,7 +3,6 @@
 [Link al Product Backlog / Github Project](https://github.com/users/santiagoalarc/projects/2/views/1)
 
 ## Planeación Inicial Para Inception
-
 |  ID  | Puntos de Historia de Usuario | Sprint Para la historia |
 |:----:|:-------:|:-------:|
 | [HU01](https://github.com/santiagoalarc/frontVynils/issues/1) | 8 | #1 |
@@ -22,20 +21,21 @@
 ### SPRINT 1
 - [Daily #3 - Abril 21](https://youtu.be/REt4ENJXvwg)
 - [Daily #4 - Abril 26](https://youtu.be/x4-rflbgg1A)
-
 ### SPRINT 2
 - [Daily #5 - Mayo 4](https://youtu.be/hYWbrEwW3BM)
 - [Daily #6 - Mayo 12](https://youtu.be/OQaoP2dFOMU)
-
 ### SPRINT 3
+- [Daily #7 - Mayo 18](https://youtu.be/7x_UWE9Zk_M)
 
 ## Reuniones Planning
 [Sprint Planning - Sprint 1](https://youtu.be/1F-LrH8EEPw)
 
 ## Reuniones Planning Poker
-### SPRINT
+### INCEPTION
 [Link a la grabación](https://youtu.be/HwcXydN-70Y)
+
 [Planning Poker Project](https://app.planitpoker.com/room/QvAxHt5aveoTAIP41yDP8hft0mbF2X1Y)
+
 ![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/45d18c61-d198-46a7-8257-0cca21f36ad7)
 
 ## Diseño UI / UX
@@ -44,36 +44,40 @@
 ## Retrospectiva
 ### INCEPTION
 ![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/7548af69-ff85-432a-ae51-702e24c3b754)
+
 [Enlace de miró](https://miro.com/welcomeonboard/YmN2VzNMVE9IY1k5NWtSbGpld3ZMbW5CdGszUHZUdnZ0U2ZDczFqcWdGSVViVTd4bzBlaGk3c2hEdDJ0dGZFTHwzNDU4NzY0NTc3MjkwOTc0Mzc2fDI=?share_link_id=513769519316)
+
+[Retrospectiva Inception](https://youtu.be/-kMZTyhF_N8)
+
 ### SPRINT 1
-### SPRINT 2
-### SPRINT 3
-
-
-## SPRINT 2
-## Retrospectiva del sprint 1
-
 ![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/f9a99aa5-a504-4bef-95da-ca8e68ed114d)
 
-https://miro.com/app/board/uXjVKLrXML4=/?share_link_id=225344026390
+[Enlace de miró](https://miro.com/app/board/uXjVKLrXML4=/?share_link_id=225344026390)
+
+[Retrospectiva Sprint 1](https://youtu.be/GBegSLewbf8)
+
+### SPRINT 2
+<img width="1301" alt="Screenshot 2024-05-21 at 9 30 05 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/39836a83-de8b-499e-8f49-21eb6f0fa591">
+
+[Enlace de miró](https://miro.com/app/board/uXjVKGf7TQQ=/?share_link_id=694596050851)
+
+[Retrospectiva Sprint 2](https://youtu.be/pK1c33lbuK4)
 
 En la ceremonia de retrospectiva, hemos alcanzado conclusiones positivas sobre nuestro trabajo en equipo. Estamos satisfechos al constatar que hemos logrado el cumplimiento de nuestros compromisos. Este éxito se debe en gran medida a la excelente organización del tiempo y al apoyo transversal que hemos recibido por parte de todos los integrantes del equipo. Reconocemos el esfuerzo y la colaboración de cada uno, lo cual ha sido fundamental para alcanzar nuestros objetivos.
 
 Como parte de nuestro proceso de mejora continua, hemos identificado la necesidad de establecer una reunión sincrónica de forma regular para mantenernos alineados y abordar cualquier desafío de manera oportuna. Por lo tanto, hemos decidido crear la Reunión sincrónica los jueves a las 7pm (o un día antes), con el fin de facilitar la coordinación y la comunicación efectiva entre todos los miembros del equipo. Estamos seguros de que esta práctica nos ayudará a mantenernos en la misma página y a seguir alcanzando nuestros objetivos de manera exitosa.
 
-## Charts Sprint 1
-
+## Charts
+### SPRINT 1 / 2
 <img width="1021" alt="image" src="https://github.com/santiagoalarc/frontVynils/assets/139934363/896957b5-e57d-4fe3-962b-081d03450243">
 
 #### Analisis Burndown Chart
-
 En este burndown chart generado del sprint anterior se puede evidenciar que se completo en su totalidad del trabajo planificado para ser desarrollado durante el sprint, hasta el momento no se han identificado riesgos que puedan entorpecer los tiempos de desarrollo, ademas se identifican patrones de trabajo donde el esfuerzo del equipo se incrementa conforme el sprint va terminando.
 
 <img width="1021" alt="Screenshot 2024-05-12 at 3 21 44 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/137e65f7-86ff-4bfb-ac87-05f96bfd2ebd">
 <img width="1023" alt="Screenshot 2024-05-12 at 3 18 28 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/bcba9829-e77a-4ca7-9449-61551c4f04b8">
 
 #### Analisis Velocity Chart
-
 Los gráficos de velocidad revelan que la carga de trabajo ha sido congruente con los requerimientos previstos para el sprint, y si las estimaciones de la velocidad del equipo y el desarrollo de las historias de usuario han sido adecuadas en relación al esfuerzo requerido.
 
 Por otro lado, se puede evidenciar que la carga de trabajo designada durante los sprints ha sido consistente a lo largo de estas dos primeras iteraciones.
@@ -87,14 +91,11 @@ Destacar el papel fundamental de la adaptabilidad del equipo es crucial. A lo la
 
 En resumen, la conclusión exitosa de esta primera etapa del proyecto es el resultado de un trabajo arduo, una colaboración excepcional y una mentalidad centrada en la excelencia. Este logro sienta una base sólida para futuras iteraciones, demostrando la capacidad del equipo para enfrentar cualquier desafío con determinación y confianza.
 
-## Reuniones Sprint 2
-
-- [Retrospectiva Sprint 1](https://youtu.be/GBegSLewbf8)
-- [Daily #5 - Mayo 4](https://youtu.be/hYWbrEwW3BM)
-- [Daily #6 - Mayo 12](https://youtu.be/OQaoP2dFOMU)
-
-## Diseño arquitectónico del sistema 
+## Documentacion
+### SPRINT 1 / 2
+#### Diseño arquitectónico del sistema 
 **Este es el link de los recursos:** 
+
 #### Diagrama de Contexto
 ![components-CONTEXTO (1)](https://github.com/santiagoalarc/frontVynils/assets/66458397/b1b2b67e-d162-45d0-8e1c-a07c5923b0c2)
 
@@ -113,7 +114,7 @@ En resumen, la conclusión exitosa de esta primera etapa del proyecto es el resu
 #### Modelo de datos
 ![components-MODELO DATOS](https://github.com/santiagoalarc/frontVynils/assets/66458397/40a5a827-8a64-4193-a0d3-f5bca784694b)
 
-## Micro-optimizaciones
+#### Micro-optimizaciones
 
 En el proyecto de Android, recientemente se realizaron microoptimizaciones que se centraron en mejorar la eficiencia y el rendimiento del código. Estas optimizaciones abarcaron dos áreas principales: la eliminación de recursos no utilizados y la modificación del ciclo de procesamiento de respuestas del servidor.
 
@@ -123,12 +124,12 @@ En segundo lugar, se optimizó el ciclo de procesamiento de respuestas del servi
 
 ![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/a65fb1d0-2dab-4bca-8e30-fbae979a3a5f)
 
-
 Estas microoptimizaciones no solo mejoraron el rendimiento general de la aplicación, sino que también sentaron las bases para un código más limpio, eficiente y fácil de mantener en el futuro. La atención a estos detalles a nivel de código ha contribuido significativamente a la experiencia del usuario y al éxito del proyecto en su conjunto.
 
 ## Estrategia de pruebas
 **Las pruebas estan alojadas en com.example.frontVynils:androidTest/ui**
 
+### SPRINT 1 / 2
 #### Objetivo
 
 El objetivo principal de la estrategia es integrar pruebas de extremo a extremo y escenarios de validación de datos en las funcionalidades desarrolladas en Vynils. Esto con la finalidad de cubrir la totalidad del producto conforme se van desarrollando nuevas funcionalidades durante cada iteración, para esto se establecen los siguientes objetivos específicos: 
@@ -149,7 +150,6 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 - E2E
 - Generación de datos (La estrategia de generación de datos será **Aleatoria**)
 
-
 #### Resultados obtenidos (Video)
 
 * [Enlace video ejecución de pruebas SPRINT 1](https://youtu.be/4QY9XiR8GOA)
@@ -161,17 +161,20 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 <img width="1728" alt="Screenshot 2024-05-13 at 1 14 44 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/f35b2220-383f-4710-b771-a53f179784ea">
 
 * Errores encontrados: 
-[Bug1](https://github.com/santiagoalarc/frontVynils/issues/36)
-[Bug2](https://github.com/santiagoalarc/frontVynils/issues/49)
-
+[Bug1 (SPRINT 1)](https://github.com/santiagoalarc/frontVynils/issues/36)
+[Bug2 (SPRINT 2)](https://github.com/santiagoalarc/frontVynils/issues/49)
 
 #### Anexos
 
-- [Documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_tibaquira_uniandes_edu_co/EcOju3yxPLtNtbeCTfo0hEgB741C54z4C4yM3oXkslA_4w?e=AXbgbq)
+- [Documento de estrategia de pruebas (SPRINT 1/2)](https://uniandes-my.sharepoint.com/:w:/g/personal/j_tibaquira_uniandes_edu_co/EcOju3yxPLtNtbeCTfo0hEgB741C54z4C4yM3oXkslA_4w?e=AXbgbq)
+
+### SPRINT 3
+
+- [Documento de estrategia de pruebas Actualizado. (SPRINT 3)](Por definir)
 
 ## Perfilamiento y desempeño
 
-### Sprint 1
+### SPRINT 1
 
 **Rendimiento**
 
@@ -182,7 +185,7 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 <img width="802" alt="Screenshot 2024-05-13 at 1 34 56 AM"
  src="https://github.com/santiagoalarc/frontVynils/assets/66458397/7c1fc962-a323-4996-a723-d82e8f8584a4">
 
-### Sprint 2
+### SPRINT 2
 
 **Rendimiento**
 
@@ -191,6 +194,8 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 **Pruebas**
 
 <img width="827" alt="Screenshot 2024-05-13 at 1 33 02 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/949e6b9c-bc5b-44f5-b0d6-8c68d89a4bf5">
+
+### SPRINT 3
 
 ### Analisis
 Durante el proceso de perfilamiento de la aplicación, se llevó a cabo una evaluación exhaustiva del rendimiento del software durante una actualización. Este proceso no solo implicó la implementación de mejoras generales, sino también la adopción de micro-optimizaciones específicas. Entre estas últimas se incluyeron la revisión y optimización de las importaciones en todo el proyecto, así como la implementación de estrategias de caché en escenarios que lo requerían.
