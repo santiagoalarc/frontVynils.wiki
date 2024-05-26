@@ -198,6 +198,8 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 
 ## Perfilamiento y desempeño
 
+Se sugiere llevar a cabo pruebas de rendimiento mediante la creación de una sesión de perfilamiento en Android Studio. Durante esta sesión, se ejecutará todo el conjunto de pruebas de la aplicación, manteniendo la sesión activa en segundo plano para capturar todas las métricas relacionadas con el comportamiento de la aplicación. Posteriormente, se analizarán estas métricas, incluyendo los límites y el consumo de recursos de memoria y CPU, así como el tiempo de ejecución de las pruebas y el tiempo de carga de las pantallas. 
+
 ### SPRINT 1
 
 **Rendimiento**
