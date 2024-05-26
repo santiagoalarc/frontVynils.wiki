@@ -310,3 +310,17 @@ Proporcione descripciones de contenido para elementos interactivos utilizando an
 * Accessibility Scanner: Una herramienta de Google para analizar aplicaciones y proporcionar sugerencias para mejorar la accesibilidad. 
 
 * Implementando estas prácticas recomendadas, se puede lograr que su aplicación sea más inclusiva y accesible para todos los usuarios.
+
+### ANALISIS ACTUAL
+ITEM | ESTADO ACTUAL | ACCION
+-- | -- | --
+Etiquetas de contenido | Actualmente en las imágenes y campos de la aplicación se emplean descripciones previendo el uso de lectores de contenido o talkBacks | Realizar una revisión de los componentes de la aplicación y agregar el atributo.
+Diseño Adaptativo | Los constraints y layouts son empleados de forma jerárquica y se han probado en diferentes dispositivos tanto físicos como emulados dentro de Android studio | Realizar una revisión de los componentes de la aplicación y agregar el atributo.
+Contraste de colores | El diseño de la página es oscuro, el contraste de colores puede no ser suficiente. | Utilizar Contrast Checker y Acentuar textos.
+Tamaño de texto y escalabilidad | No contamos con esta funcionalidad. | Para un segundo MVP de la aplicación puede ser posible agregarla para incrementar la accesibilidad, pero con el tiempo actual no.
+Navegación por teclado | No contamos con esta funcionalidad. | El wireframe y diseño inicial de la aplicación fue pensado exclusivamente para una aplicación móvil.
+Compatibilidad por talkBack | Los componentes actuales contienen atributos alternativos / Descripción. | Realizar una revisión de los componentes de la aplicación y agregar el atributo.
+Agrupación de elementos | Se emplean componentes agrupados, pero no todos tienen el atributo focusable. | Realizar una revisión de los componentes de la aplicación y agregar el atributo.
+Provisión de alternativas a los gestos | La aplicación tiene muchos botones fáciles de ver e intuitivos de usar no se sujeta solo a los gestos del dispositivo. | Realizar una revisión del flujo completo de la aplicación en búsqueda de dificultades.
+Animaciones y transiciones | La aplicación no cuenta con animaciones o transiciones rápidas, todas las empleadas han sido bajo la configuración por defecto de Android | Realizar una revisión del flujo completo de la aplicación en búsqueda de dificultades.
+
