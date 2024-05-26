@@ -342,3 +342,110 @@ Agrupación de elementos | Se emplean componentes agrupados, pero no todos tiene
 Provisión de alternativas a los gestos | La aplicación tiene muchos botones fáciles de ver e intuitivos de usar no se sujeta solo a los gestos del dispositivo. | Realizar una revisión del flujo completo de la aplicación en búsqueda de dificultades.
 Animaciones y transiciones | La aplicación no cuenta con animaciones o transiciones rápidas, todas las empleadas han sido bajo la configuración por defecto de Android | Realizar una revisión del flujo completo de la aplicación en búsqueda de dificultades.
 
+### RESULTADOS ACCESIBILITY SCANNER
+ 
+![screen1](https://github.com/santiagoalarc/frontVynils/assets/66458397/9ba6386d-0c02-4fb2-8ae2-77e221a10509)
+
+**Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Descripciones de elementos:** com.example.frontvynils:id/musician_image 
+Hay varios elementos con la misma descripción. 
+El texto hablado de este elemento en el que no se puede hacer clic: "Es un cantautor, compositor, actor, escritor, poeta y músico español." es idéntico al de otros 1 elementos. 
+
+![screen3](https://github.com/santiagoalarc/frontVynils/assets/66458397/ad91e8c7-ec47-46c3-bbf2-68cc8a7f2411)
+
+**Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento: ** com.example.frontvynils:id/collectorFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Descripciones de elementos:** com.example.frontvynils:id/collector_image1 
+Hay varios elementos con la misma descripción. 
+El texto hablado de este elemento en el que no se puede hacer clic: "Jaime Andrés Monsalve" es idéntico al de otros 2 elementos. 
+
+![screen4](https://github.com/santiagoalarc/frontVynils/assets/66458397/561ecaeb-7dd1-417d-92b0-d95d5148e133)
+
+**Elemento táctil:** com.example.frontvynils:id/search_edit_text 
+¿Por qué no agrandas este elemento en el que se puede hacer clic? 
+Este elemento tiene una altura de 39dp. ¿Por qué no la aumentas a 48dp o a un valor superior? 
+**Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Contraste del texto:** com.example.frontvynils:id/search_edit_text 
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? 
+La relación de contraste del texto del elemento es 1,17. Esta cifra se basa en un color de primer plano estimado de #F0ECF2 y un color de fondo estimado de #FFFFFF. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3,00 o a un valor superior. 
+ 
+![screen5](https://github.com/santiagoalarc/frontVynils/assets/66458397/f6657700-a78e-4038-b4d6-5b3881da352a)
+
+**Elemento táctil:** com.example.frontvynils:id/saveAlbum 
+¿Por qué no agrandas este elemento en el que se puede hacer clic? 
+El tamaño de este elemento es 40dp x 40dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior? 
+**Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
+![screen6](https://github.com/santiagoalarc/frontVynils/assets/66458397/e767075f-9499-44df-994f-f429d6d0353d)
+
+**Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.  
+**Ajuste de texto:** [40,290][293,393] 
+Esta TextView tiene un tamaño fijo y un texto ajustable. 
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe. 
+**Descripciones de elementos:** [540,393][1040,814] 
+Hay varios elementos con la misma descripción. 
+El texto hablado de este elemento en el que se puede hacer clic: "Buscando América, Buscando América" es idéntico al de otros 1 elementos. 
+**Descripciones de elementos:** [40,393][540,814] 
+Hay varios elementos con la misma descripción. 
+El texto hablado de este elemento en el que se puede hacer clic: "Test, Test" es idéntico al de otros 1 elementos. 
+
+![screen7](https://github.com/santiagoalarc/frontVynils/assets/66458397/a1e9d499-c164-4424-bede-c136a543e1ed)
+
+**Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del tipo de elemento:** com.example.frontvynils:id/floatingSaveTrackActionButton 
+Es posible que la descripción del contenido de este elemento contenga texto innecesario. 
+La descripción del contenido de este elemento, "Botón para guardar Track", contiene el tipo de elemento "botón". 
+**Descripciones de elementos:** com.example.frontvynils:id/album_cover 
+Hay varios elementos con la misma descripción. 
+El texto hablado de este elemento en el que no se puede hacer clic: "Buscando América" es idéntico al de otros 1 elementos. 
+
+![screen8](https://github.com/santiagoalarc/frontVynils/assets/66458397/bec241a8-8659-4cdb-af53-3747c13fbb59)
+
+**Elemento táctil:** com.example.frontvynils:id/saveTrack 
+¿Por qué no agrandas este elemento en el que se puede hacer clic? 
+El tamaño de este elemento es 40dp x 40dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior? 
+**Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
+![screen9](https://github.com/santiagoalarc/frontVynils/assets/66458397/0007af3b-76b3-43c6-91f2-f2beacf148e1)
+
+**Elemento táctil:** com.example.frontvynils:id/search_edit_text 
+¿Por qué no agrandas este elemento en el que se puede hacer clic? 
+Este elemento tiene una altura de 39dp. ¿Por qué no la aumentas a 48dp o a un valor superior? 
+**Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+**Contraste del texto:** com.example.frontvynils:id/search_edit_text 
+
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? 
+
+La relación de contraste del texto del elemento es 1,17. Esta cifra se basa en un color de primer plano estimado de #F0ECF2 y un color de fondo estimado de #FFFFFF. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3,00 o a un valor superior. 
+[Zip Reporte](https://drive.google.com/file/d/15-dlPhDMbht7-aXdFxSnilbbo8GigJp1/view?usp=sharing)
