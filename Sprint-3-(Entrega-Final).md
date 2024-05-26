@@ -109,7 +109,6 @@ La adaptabilidad del equipo ha sido fundamental para enfrentar los desafíos y c
 En resumen, Nuevamente: "el éxito de esta segunda iteración es un reflejo del esfuerzo constante y la colaboración excepcional del equipo. La consistencia en la entrega de valor y la satisfacción del cliente establecen una base sólida para las futuras iteraciones, reforzando la confianza en la capacidad del equipo para superar cualquier desafío con determinación y excelencia."
 
 ## Documentacion
-### SPRINT 1 / 2
 #### Diseño arquitectónico del sistema 
 [Este es el link de los recursos](https://drive.google.com/file/d/1K228n6gxWsGkNKGiPvVdLMjqcMKzqSpH/view?usp=drive_link)
 
@@ -132,7 +131,6 @@ En resumen, Nuevamente: "el éxito de esta segunda iteración es un reflejo del 
 ![components-MODELO DATOS](https://github.com/santiagoalarc/frontVynils/assets/66458397/40a5a827-8a64-4193-a0d3-f5bca784694b)
 
 ## Micro-optimizaciones
-### SPRINT 1/2
 En el proyecto de Android, recientemente se realizaron microoptimizaciones que se centraron en mejorar la eficiencia y el rendimiento del código. Estas optimizaciones abarcaron dos áreas principales: la eliminación de recursos no utilizados y la modificación del ciclo de procesamiento de respuestas del servidor.
 
 En primer lugar, se llevó a cabo la revisión de los recursos del proyecto para identificar y eliminar aquellos que no estaban siendo utilizados. Esto incluyó recursos de diseño, imágenes, archivos de código y cualquier otro elemento que no contribuyera activamente al funcionamiento de la aplicación. La eliminación de estos recursos no solo redujo el tamaño total de la aplicación, sino que también mejoró la eficiencia del proceso de compilación y la velocidad de carga. Para la eliminación de las importaciones no implementadas se uso la herramienta del IDE el cual consistía en dar clic derecho en el folder app, y luego seleccionar la opción de optimizar importaciones. 
@@ -142,7 +140,6 @@ En segundo lugar, se optimizó el ciclo de procesamiento de respuestas del servi
 ![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/a65fb1d0-2dab-4bca-8e30-fbae979a3a5f)
 
 Estas microoptimizaciones no solo mejoraron el rendimiento general de la aplicación, sino que también sentaron las bases para un código más limpio, eficiente y fácil de mantener en el futuro. La atención a estos detalles a nivel de código ha contribuido significativamente a la experiencia del usuario y al éxito del proyecto en su conjunto.
-### SPRINT 3
 
 ## Estrategia de pruebas
 **Las pruebas estan alojadas en com.example.frontVynils:androidTest/ui**
@@ -222,7 +219,12 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 <img width="827" alt="Screenshot 2024-05-13 at 1 33 02 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/949e6b9c-bc5b-44f5-b0d6-8c68d89a4bf5">
 
 ### SPRINT 3
+
+**Rendimiento**
+
 <img width="1441" alt="Screenshot 2024-05-26 at 12 35 31 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/55c002a2-7a7f-4006-9800-fa8f70943956">
+
+**Pruebas**
 
 <img width="821" alt="Screenshot 2024-05-26 at 12 33 34 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/8fb4056e-ad7b-4622-b748-55f4dc2d3cd9">
 
@@ -234,3 +236,77 @@ Se puede evidenciar que el consumo de recursos es muy similar entre los dos Spri
 Además, el tiempo de ejecución de las pruebas se vio reducido en un 25% y el consumo de memoria pese a que se ha mantenido en niveles similares este en menos ocasiones se reduce a 0% otorgando un tiempo de respuesta más rápido de la app. 
 
 Durante el último sprint, fue necesario actualizar varias pruebas después de probar las funcionalidades de guardado, ya que no estaban diseñadas previamente para este propósito. Además, se observaron comportamientos similares a los de otros sprints, sin picos superiores al 50%. Sin embargo, las pruebas, tras la actualización, tardaron un 30% más en ejecutarse que antes. A pesar de este incremento en el tiempo de ejecución, la aplicación se comporta de manera natural, sin inconvenientes de CPU o memoria. Este aumento en los tiempos se debe a las nuevas funcionalidades y al incremento de pausas durante la ejecución. 
+
+## ACCESIBILIDAD
+### CONTEXTO
+Mejorar la accesibilidad en aplicaciones Android es esencial para garantizar que todos los usuarios, independientemente de sus capacidades, puedan utilizar la aplicación de manera efectiva. A continuación, se presentan algunas prácticas recomendadas para mejorar la accesibilidad en Android: 
+
+Uso de Etiquetas de Contenido 
+
+Proporcione descripciones de contenido para elementos interactivos utilizando android:contentDescription. Esto permite que los usuarios que utilizan lectores de pantalla comprendan la función de los elementos. 
+
+**Diseño Adaptativo**
+
+* Asegúrese de que su aplicación sea utilizable en diferentes tamaños de pantalla y orientaciones. 
+
+* Utilice ConstraintLayout o LinearLayout para crear interfaces de usuario que se adapten bien a diversos dispositivos. 
+
+**Contraste de Colores**
+
+* Asegúrese de que haya suficiente contraste entre el texto y el fondo para que sea legible para usuarios con baja visión. 
+
+* Use herramientas como el Contrast Checker para verificar el contraste de colores. 
+
+**Tamaño de Texto y Escalabilidad**
+
+* Permita a los usuarios ajustar el tamaño del texto de acuerdo con sus preferencias. 
+
+* Utilice sp (scale-independent pixels) en lugar de dp para el tamaño del texto. 
+
+* Asegúrese de que el texto sea legible incluso cuando se cambia el tamaño de la fuente desde la configuración del dispositivo. 
+
+**Navegación por Teclado**
+
+* Asegúrese de que todos los elementos interactivos sean accesibles mediante el teclado. 
+
+* Utilice atributos como android:focusable, android:focusableInTouchMode y android:nextFocusDown para controlar la navegación. 
+
+**Compatibilidad con TalkBack**
+
+* Pruebe su aplicación con TalkBack, el lector de pantalla de Android. 
+
+* Asegúrese de que todos los elementos de la interfaz de usuario sean accesibles y que las descripciones sean claras y útiles. 
+
+**Agrupación de Elementos**
+
+* Agrupe elementos relacionados para que sean tratados como una sola unidad por los lectores de pantalla. 
+
+* Utilice android:focusable="true" y android:focusableInTouchMode="true" para los contenedores. 
+
+**Provisión de Alternativas a los Gestos**
+
+* Para usuarios que tienen dificultades con los gestos, proporcione alternativas de navegación y control, como botones o menús. 
+
+* Implemente accesos directos de teclado y atajos de navegación. 
+
+**Animaciones y Transiciones**
+
+* Asegúrese de que las animaciones y transiciones no sean demasiado rápidas o confusas. 
+
+* Proporcione opciones para desactivar o reducir las animaciones en la configuración de la aplicación. 
+
+**Pruebas de Accesibilidad**
+
+* Realice pruebas de accesibilidad regularmente con herramientas como el Accessibility Scanner. 
+
+* Recoja comentarios de usuarios con discapacidades y ajuste la aplicación en consecuencia. 
+
+**Herramientas y Recursos Adicionales**
+
+* Android Accessibility Suite: Un conjunto de herramientas para desarrolladores y usuarios para mejorar la accesibilidad en Android. 
+
+* Guía del Desarrollador sobre Accesibilidad: La guía oficial de desarrolladores de Android sobre accesibilidad, disponible en la documentación de Android. 
+
+* Accessibility Scanner: Una herramienta de Google para analizar aplicaciones y proporcionar sugerencias para mejorar la accesibilidad. 
+
+* Implementando estas prácticas recomendadas, se puede lograr que su aplicación sea más inclusiva y accesible para todos los usuarios.
