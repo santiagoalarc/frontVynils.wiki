@@ -147,7 +147,6 @@ Estas microoptimizaciones no solo mejoraron el rendimiento general de la aplicac
 ## Estrategia de pruebas
 **Las pruebas estan alojadas en com.example.frontVynils:androidTest/ui**
 
-### SPRINT 1 / 2
 #### Objetivo
 
 El objetivo principal de la estrategia es integrar pruebas de extremo a extremo y escenarios de validación de datos en las funcionalidades desarrolladas en Vynils. Esto con la finalidad de cubrir la totalidad del producto conforme se van desarrollando nuevas funcionalidades durante cada iteración, para esto se establecen los siguientes objetivos específicos: 
@@ -167,6 +166,8 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 
 - E2E
 - Generación de datos (La estrategia de generación de datos será **Aleatoria**)
+- Pruebas de reconocimiento y exploratorias
+- Pruebas de accesibilidad
 
 #### Resultados obtenidos (Video)
 
@@ -182,16 +183,20 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 <img width="1728" alt="Screenshot 2024-05-26 at 12 32 49 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/84ed3d2b-f2be-43fa-ae6d-5b180207943a">
 
 * Errores encontrados: 
+
 [Bug1 (SPRINT 1)](https://github.com/santiagoalarc/frontVynils/issues/36)
+
 [Bug2 (SPRINT 2)](https://github.com/santiagoalarc/frontVynils/issues/49)
+
+[Bug3 (SPRINT 3)](https://github.com/santiagoalarc/frontVynils/issues/56)
+
+[Bug4 (SPRINT 3)](https://github.com/santiagoalarc/frontVynils/issues/57)
 
 #### Anexos
 
 - [Documento de estrategia de pruebas (SPRINT 1/2)](https://uniandes-my.sharepoint.com/:w:/g/personal/j_tibaquira_uniandes_edu_co/EcOju3yxPLtNtbeCTfo0hEgB741C54z4C4yM3oXkslA_4w?e=AXbgbq)
 
-### SPRINT 3
-
-- [Documento de estrategia de pruebas Actualizado. (SPRINT 3)](Por definir)
+- [Documento de estrategia de pruebas Actualizado. (SPRINT 3)](https://uniandes-my.sharepoint.com/:w:/g/personal/j_tibaquira_uniandes_edu_co/EQdnimDejKFKvSGUHN9Sx24BkSExSqezBZulEAP2L17u9g?e=G97Un7)
 
 ## Perfilamiento y desempeño
 
@@ -217,10 +222,15 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 <img width="827" alt="Screenshot 2024-05-13 at 1 33 02 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/949e6b9c-bc5b-44f5-b0d6-8c68d89a4bf5">
 
 ### SPRINT 3
+<img width="1441" alt="Screenshot 2024-05-26 at 12 35 31 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/55c002a2-7a7f-4006-9800-fa8f70943956">
+
+<img width="821" alt="Screenshot 2024-05-26 at 12 33 34 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/8fb4056e-ad7b-4622-b748-55f4dc2d3cd9">
 
 ### Analisis
-Durante el proceso de perfilamiento de la aplicación, se llevó a cabo una evaluación exhaustiva del rendimiento del software durante una actualización. Este proceso no solo implicó la implementación de mejoras generales, sino también la adopción de micro-optimizaciones específicas. Entre estas últimas se incluyeron la revisión y optimización de las importaciones en todo el proyecto, así como la implementación de estrategias de caché en escenarios que lo requerían.
+Durante el proceso de perfilamiento de la aplicación, se llevó a cabo una evaluación exhaustiva del rendimiento del software durante una actualización. Este proceso no solo implicó la implementación de mejoras generales, sino también la adopción de micro-optimizaciones específicas. Entre estas últimas se incluyeron la revisión y optimización de las importaciones en todo el proyecto, así como la implementación de estrategias de caché en escenarios que lo requerían. 
 
-Se puede evidenciar que el consumo de recursos es muy similar entre los dos sprints pese a que la plataforma a crecido exponencialmente durante la segunda iteracion acogiendo dos nuevas funcionalidades (Coleccionistas y artistas), por ende se puede conculir que las buenas practicas para mejorar el consumo de memoria y las micro-optimizaciones mejoraron el desempeño del sistema.
+Se puede evidenciar que el consumo de recursos es muy similar entre los dos Sprint pese a que la plataforma ha crecido exponencialmente durante la segunda iteración acogiendo dos nuevas funcionalidades (Coleccionistas y artistas), por ende, se puede concluir que las buenas prácticas para mejorar el consumo de memoria y las micro-optimizaciones mejoraron el desempeño del sistema. 
 
-Ademas, el tiempo de ejecucion de las pruebas se vio reducido en un 25% y el consumo de memoria pese a que se ha mantenido en niveles similares este en menos ocasiones se reduce a 0% otorgando un tiempo de respuesta mas rapido de la app.
+Además, el tiempo de ejecución de las pruebas se vio reducido en un 25% y el consumo de memoria pese a que se ha mantenido en niveles similares este en menos ocasiones se reduce a 0% otorgando un tiempo de respuesta más rápido de la app. 
+
+Durante el último sprint, fue necesario actualizar varias pruebas después de probar las funcionalidades de guardado, ya que no estaban diseñadas previamente para este propósito. Además, se observaron comportamientos similares a los de otros sprints, sin picos superiores al 50%. Sin embargo, las pruebas, tras la actualización, tardaron un 30% más en ejecutarse que antes. A pesar de este incremento en el tiempo de ejecución, la aplicación se comporta de manera natural, sin inconvenientes de CPU o memoria. Este aumento en los tiempos se debe a las nuevas funcionalidades y al incremento de pausas durante la ejecución. 
