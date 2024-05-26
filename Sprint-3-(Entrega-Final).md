@@ -108,6 +108,21 @@ Gracias a una planificación minuciosa y al arduo trabajo del equipo, se ha logr
 La adaptabilidad del equipo ha sido fundamental para enfrentar los desafíos y cambios inesperados, demostrando una notable capacidad para ajustarse y encontrar soluciones eficaces. Este enfoque flexible y proactivo ha sido clave para mantener el impulso y asegurar que se cumplan los compromisos adquiridos con el cliente.
 
 En resumen, Nuevamente: "el éxito de esta segunda iteración es un reflejo del esfuerzo constante y la colaboración excepcional del equipo. La consistencia en la entrega de valor y la satisfacción del cliente establecen una base sólida para las futuras iteraciones, reforzando la confianza en la capacidad del equipo para superar cualquier desafío con determinación y excelencia."
+### SPRINT 3
+![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/3e30f479-0170-41a0-a748-aaff5a8d3264)
+
+
+#### Analisis Velocity Chart
+Los gráficos de velocidad reflejan que la carga de trabajo ha sido consistente con los requisitos planificados para el penúltimo sprint, lo que sugiere que las estimaciones del equipo y el desarrollo de las historias de usuario han sido adecuados en términos de esfuerzo requerido. Además, se nota que la carga de trabajo asignada durante los sprints ha mantenido una consistencia a lo largo de todas las iteraciones hasta la fecha.
+
+#### Reflexion
+La tercera iteración del sprint ha concluido exitosamente, al igual que las anteriores, y el feedback proporcionado por el Product Owner (PO) ha sido positivo. Las estimaciones y la distribución de tareas han sido adecuadas, y la velocidad de trabajo, así como el tiempo estimado por cada miembro del equipo, ha sido consistente con las expectativas.
+
+Gracias a una planificación meticulosa y al arduo trabajo del equipo, se ha logrado entregar nuevamente valor al cliente durante esta iteración. La coordinación y eficiencia en la ejecución de las tareas asignadas han permitido alcanzar los objetivos establecidos. Además, la comunicación efectiva entre los miembros del equipo y el PO ha facilitado la alineación de metas y la resolución de cualquier inconveniente surgido durante el proceso.
+
+La adaptabilidad del equipo ha sido fundamental para enfrentar desafíos y cambios inesperados, demostrando una notable capacidad para ajustarse y encontrar soluciones eficaces. Este enfoque flexible y proactivo ha sido clave para mantener el impulso y asegurar que se cumplan los compromisos adquiridos con el cliente.
+
+En resumen, el éxito de esta tercera iteración es un reflejo del esfuerzo constante y la colaboración excepcional del equipo. La consistencia en la entrega de valor y la satisfacción del cliente establecen una base sólida para futuras iteraciones, reforzando la confianza en la capacidad del equipo para superar cualquier desafío con determinación y excelencia.
 
 ## Documentacion
 #### Diseño arquitectónico del sistema 
