@@ -26,7 +26,7 @@
 - [Daily #6 - Mayo 12](https://youtu.be/OQaoP2dFOMU)
 ### SPRINT 3
 - [Daily #7 - Mayo 18](https://youtu.be/7x_UWE9Zk_M)
-- [Daily #8 - Mayo 21](https://youtu.be/aF7o-16hZfY)
+- [Daily #8 - Mayo 24](https://youtu.be/aF7o-16hZfY)
 
 ## Reuniones Planning
 [Sprint Planning - Sprint 1](https://youtu.be/1F-LrH8EEPw)
