@@ -348,10 +348,13 @@ Animaciones y transiciones | La aplicación no cuenta con animaciones o transici
 
 **Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Descripciones de elementos:** com.example.frontvynils:id/musician_image 
 Hay varios elementos con la misma descripción. 
 El texto hablado de este elemento en el que no se puede hacer clic: "Es un cantautor, compositor, actor, escritor, poeta y músico español." es idéntico al de otros 1 elementos. 
@@ -360,10 +363,13 @@ El texto hablado de este elemento en el que no se puede hacer clic: "Es un canta
 
 **Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
-**Etiqueta del elemento: ** com.example.frontvynils:id/collectorFragment 
+
+**Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Descripciones de elementos:** com.example.frontvynils:id/collector_image1 
 Hay varios elementos con la misma descripción. 
 El texto hablado de este elemento en el que no se puede hacer clic: "Jaime Andrés Monsalve" es idéntico al de otros 2 elementos. 
@@ -373,10 +379,13 @@ El texto hablado de este elemento en el que no se puede hacer clic: "Jaime Andr�
 **Elemento táctil:** com.example.frontvynils:id/search_edit_text 
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? 
 Este elemento tiene una altura de 39dp. ¿Por qué no la aumentas a 48dp o a un valor superior? 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Contraste del texto:** com.example.frontvynils:id/search_edit_text 
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? 
 La relación de contraste del texto del elemento es 1,17. Esta cifra se basa en un color de primer plano estimado de #F0ECF2 y un color de fondo estimado de #FFFFFF. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3,00 o a un valor superior. 
@@ -386,8 +395,10 @@ La relación de contraste del texto del elemento es 1,17. Esta cifra se basa en 
 **Elemento táctil:** com.example.frontvynils:id/saveAlbum 
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? 
 El tamaño de este elemento es 40dp x 40dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior? 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
 
@@ -395,12 +406,15 @@ Es posible que este elemento no tenga una etiqueta que pueda leer un lector de p
 
 **Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.  
+
 **Ajuste de texto:** [40,290][293,393] 
 Esta TextView tiene un tamaño fijo y un texto ajustable. 
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe. 
+
 **Descripciones de elementos:** [540,393][1040,814] 
 Hay varios elementos con la misma descripción. 
 El texto hablado de este elemento en el que se puede hacer clic: "Buscando América, Buscando América" es idéntico al de otros 1 elementos. 
+
 **Descripciones de elementos:** [40,393][540,814] 
 Hay varios elementos con la misma descripción. 
 El texto hablado de este elemento en el que se puede hacer clic: "Test, Test" es idéntico al de otros 1 elementos. 
@@ -409,13 +423,17 @@ El texto hablado de este elemento en el que se puede hacer clic: "Test, Test" es
 
 **Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del tipo de elemento:** com.example.frontvynils:id/floatingSaveTrackActionButton 
 Es posible que la descripción del contenido de este elemento contenga texto innecesario. 
 La descripción del contenido de este elemento, "Botón para guardar Track", contiene el tipo de elemento "botón". 
+
 **Descripciones de elementos:** com.example.frontvynils:id/album_cover 
 Hay varios elementos con la misma descripción. 
 El texto hablado de este elemento en el que no se puede hacer clic: "Buscando América" es idéntico al de otros 1 elementos. 
@@ -425,10 +443,13 @@ El texto hablado de este elemento en el que no se puede hacer clic: "Buscando Am
 **Elemento táctil:** com.example.frontvynils:id/saveTrack 
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? 
 El tamaño de este elemento es 40dp x 40dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior? 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
 
@@ -437,15 +458,17 @@ Es posible que este elemento no tenga una etiqueta que pueda leer un lector de p
 **Elemento táctil:** com.example.frontvynils:id/search_edit_text 
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? 
 Este elemento tiene una altura de 39dp. ¿Por qué no la aumentas a 48dp o a un valor superior? 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/musicianFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/collectorFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Etiqueta del elemento:** com.example.frontvynils:id/albumFragment 
 Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
+
 **Contraste del texto:** com.example.frontvynils:id/search_edit_text 
-
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? 
-
 La relación de contraste del texto del elemento es 1,17. Esta cifra se basa en un color de primer plano estimado de #F0ECF2 y un color de fondo estimado de #FFFFFF. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3,00 o a un valor superior. 
 [Zip Reporte](https://drive.google.com/file/d/15-dlPhDMbht7-aXdFxSnilbbo8GigJp1/view?usp=sharing)
