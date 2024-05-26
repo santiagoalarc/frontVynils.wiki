@@ -174,9 +174,12 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 
 ![image](https://github.com/santiagoalarc/frontVynils/assets/139934363/690bcdc6-48fd-40e2-9124-130c28640d62)
 
-[Enlace video ejecucion de pruebas SPRINT 2](https://youtu.be/GtULAUzZO2M)
+* [Enlace video ejecucion de pruebas SPRINT 2](https://youtu.be/GtULAUzZO2M)
 
 <img width="1728" alt="Screenshot 2024-05-13 at 1 14 44 AM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/f35b2220-383f-4710-b771-a53f179784ea">
+
+* [Enlace video ejecucion de pruebas SPRINT 3](https://youtu.be/GuGUFYu35TU)
+<img width="1728" alt="Screenshot 2024-05-26 at 12 32 49 PM" src="https://github.com/santiagoalarc/frontVynils/assets/66458397/84ed3d2b-f2be-43fa-ae6d-5b180207943a">
 
 * Errores encontrados: 
 [Bug1 (SPRINT 1)](https://github.com/santiagoalarc/frontVynils/issues/36)
