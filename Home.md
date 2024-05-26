@@ -23,7 +23,7 @@ Hemos decidido compilar aquí también las reuniones que hemos realizado para el
 - [Daily #5 - Mayo 4](https://youtu.be/hYWbrEwW3BM)
 - [Daily #6 - Mayo 12](https://youtu.be/OQaoP2dFOMU)
 - [Daily #7 - Mayo 18](https://youtu.be/7x_UWE9Zk_M)
-- [Daily #8 - Mayo 21](https://youtu.be/hYWbrEwW3BM)
+- [Daily #8 - Mayo 21](https://youtu.be/1jIwTMi40aA)
 
 <small>Nota: El formato de tiempo de teams está alineado con UTC, Colombia está en GMT-5</small>
 
